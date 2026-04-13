@@ -1,0 +1,973 @@
+/* ---------------- index.php --------------- */
+body {
+margin: 0;
+padding: 0;
+background-color: #fff0f5;
+color: #333;
+line-height: 1.6;
+font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.topbar {
+width: 100%;
+background-color: #000;
+color: white;
+font-size: 14px;
+}
+
+  /* LOGO */
+.logo {
+font-size: 28px;
+color: #000;
+}
+
+  /* MENU TRUNG TÂM */
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 8px 40px;
+background-color: white;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+width: 100%;
+box-sizing: border-box;
+position: sticky;
+top: 0;
+z-index: 999;
+}
+
+.nav-center {
+display: flex;
+gap: 30px;
+}
+
+.nav-center a {
+text-decoration: none;
+color: #000;
+font-weight: 500;
+font-size: 18px;
+position: relative;
+}
+
+.nav-center a:hover {
+color: #d16b86;
+}
+
+  /* ICON BÊN PHẢI */
+.icons {
+display: flex;
+gap: 15px;
+align-items: center;
+}
+
+.icons img {
+width: 24px;
+height: 24px;
+cursor: pointer;
+transition: transform 0.2s ease;
+}
+
+.icons img:hover {
+transform: scale(1.1);
+}
+
+.search-box {
+display: flex;
+align-items: center;
+border: 1px solid #ccc;
+border-radius: 8px;
+padding: 4px 8px;
+margin-right: 20px;
+}
+
+.search-box input {
+border: none;
+outline: none;
+font-size: 14px;
+padding: 6px;
+width: 140px;
+}
+
+.search-box button {
+background: none;
+border: none;
+cursor: pointer;
+padding: 4px;
+}
+
+.search-box button img {
+width: 18px;
+height: 18px;
+}
+
+  /* GIỎ HÀNG */
+.cart-count {
+  position: absolute;
+  top: 0px;
+  right: -6px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  text-align: center;
+  border-radius: 50%;
+  line-height: 18px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+  /* Banner Giới Thiệu */
+.hero {
+background-image: url("images/banner_hoa.jpg"); 
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+padding: 80px;
+color: #222;
+display: flex;
+align-items: center;
+justify-content: flex-start;
+height: 250px;
+position: relative;
+}
+
+.hero-content h2 {
+font-size: 40px;
+font-weight: 700;
+color: #000;
+margin-bottom: 8px;
+line-height: 1.2; 
+}
+
+.hero-content h3 {
+font-size: 24px;
+color: #c2185b;
+font-weight: 600;
+margin-bottom: 8px;
+line-height: 1.2;
+}
+
+.hero-content p {
+font-size: 16px;
+color: #333;
+margin-bottom: 10px;
+line-height: 1.5;
+}
+
+.hero-content .btn {
+padding: 10px 24px;
+background-color: black;
+color: white;
+text-decoration: none;
+font-weight: 500;
+font-size: 15px;
+border-radius: 30px;
+transition: background-color 0.3s ease;
+display: inline-block; 
+margin-top: 10px;     
+}
+
+.hero-content .btn:hover {
+background-color: #d16b86;
+}
+
+  /* DỊCH VỤ */
+.services {
+display: flex;
+justify-content: center;
+gap: 90px;
+padding: 40px 20px;
+text-align: center;
+}
+
+.service-box {
+max-width: 300px;
+}
+
+.service-box img {
+width: 60px;
+height: 60px;
+margin-bottom: 12px;
+}
+
+.service-box h3 {
+font-size: 18px;
+font-weight: bold;
+color: #333;
+margin-bottom: 8px;
+}
+
+.service-box p {
+font-size: 15px;
+color: #666;
+margin: 0;
+}
+
+  /* SẢN PHẨM NỔI BẬT*/
+.products-section h2 {
+text-align: center;
+font-size: 28px;
+font-weight: 700;
+margin-bottom: 30px;
+color: #d16b86;
+}
+
+.product-list {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 30px;
+max-width: 1200px;
+margin: auto;
+}
+
+.product-item {
+width: 300px;
+background: #fff;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+padding: 16px;
+text-align: center;
+position: relative;
+transition: transform 0.3s ease;
+}
+
+.product-item:hover {
+transform: translateY(-5px);
+}
+
+  /* Thẻ -10% */
+.discount {
+position: absolute;
+top: 12px;
+left: 12px;
+background-color: #fdecea;
+color: #d9304f;
+font-size: 14px;
+font-weight: bold;
+padding: 4px 10px;
+border-radius: 4px;
+}
+
+  /* Hình sản phẩm */
+.product-item img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+border-radius: 6px;
+margin-bottom: 12px;
+}
+
+  /* Tên sản phẩm */
+.product-item h3 {
+font-size: 18px;
+font-weight: 600;
+margin-bottom: 6px;
+color: #333;
+}
+
+  /* Giá */
+.price {
+font-size: 18px;
+font-weight: bold;
+color: #d16b86;
+}
+
+.price del {
+font-size: 14px;
+color: #999;
+margin-left: 8px;
+}
+
+/* Nút thêm vào giỏ hàng */
+.add-to-cart-btn {
+display: inline-block;
+margin-top: 10px;
+padding: 10px 16px;
+background-color: #d16b86;
+color: white;
+border: none;
+border-radius: 6px;
+font-size: 14px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+background-color: #ba4f70;
+}
+
+  /* --------------- footer.php --------------- */
+.footer {
+  background-color: #ffe6ee;
+  padding: 40px 20px;
+  text-align: center;
+  color: #333;
+}
+
+.footer h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  min-width: 200px;
+  text-align: left;
+}
+
+.footer-col p {
+  margin: 6px 0;
+}
+
+.footer-col a {
+  text-decoration: none;
+  color: #000;
+}
+
+.footer-col a:hover {
+  color: #d16b86;
+}
+
+.footer input[type="text"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 10px;
+  width: 200px;
+}
+
+.footer-brand p {
+  margin-top: 0;
+  font-size: 15px;
+  color: #555;
+}
+
+.footer .copyright {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #666;
+}
+
+.email-subscribe {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.email-subscribe input[type="text"] {
+  width: 200px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.email-subscribe button {
+  padding: 8px;
+  background-color: #d81b60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100px;
+}
+
+.email-subscribe button:hover {
+  background-color: #ad1457;
+}
+
+/* --------------- about.php --------------- */
+.about-section {
+  padding: 50px 40px;
+  background-color: #fff;
+}
+
+.about-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.about-title span {
+  color: #d16b86;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+}
+
+.about-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-img-box {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.about-img-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.img-caption {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  background-color: white;
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+.about-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-right h3 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.about-right p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.learn-more-btn {
+  padding: 12px 28px;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.learn-more-btn:hover {
+  background-color: #d16b86;
+}
+
+/* --------------- contact.php --------------- */
+.contact-section {
+  padding: 50px 40px;
+  background-color: #fff;
+}
+
+.contact-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.contact-title span {
+  color: #d16b86;
+}
+
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background-color: black;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #d16b86;
+}
+
+.contact-image {
+  flex: 1;
+  min-width: 250px;
+}
+
+.contact-image img {
+  width: 100%;
+  max-width: 350px; 
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+/* --------------- login.php --------------- */
+.login {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #fefefe;
+}
+
+.login input {
+  display: block;
+  width: 95%;
+  padding: 10px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.login button {
+  padding: 10px 25px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.login button:hover {
+  background-color: #d16b86;
+}
+
+/* --------------- register.php --------------- */
+.register {
+  max-width: 450px;
+  margin: 80px auto;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.register input {
+  display: block;
+  width: 95%;
+  padding: 10px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.register button {
+  padding: 10px 25px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.register button:hover {
+  background-color: #d16b86;
+}
+
+/* --------------- donhang.php --------------- */
+.order-history {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff5f5;
+  border-radius: 10px;
+}
+
+.order-box {
+  background: #fff;
+  border: 1px solid #f2dede;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.order-box h3 {
+  margin-bottom: 10px;
+}
+
+.order-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.order-box li {
+  margin-bottom: 8px;
+}
+
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #fff0f5;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #e0cbd0;
+}
+
+.welcome {
+  font-size: 14px;
+  color: #333;
+}
+
+.logout-link {
+  color: #d81b60;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.logout-link:hover {
+  text-decoration: underline;
+}
+
+/* --------------- cart.php --------------- */
+.cart-container {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+}
+th {
+  background-color: #f9cadd;
+  color: #333;
+}
+img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.btn-cart {
+  padding: 8px 12px;
+  background: #d16b86;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-cart:hover {
+  background: #ba4f70;
+}
+.total {
+  text-align: right;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+}
+
+/* --------------- product.php --------------- */
+.cart-count {
+  position: absolute;
+  top: 2px;
+  right: -6px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  text-align: center;
+  border-radius: 50%;
+  line-height: 18px;
+  font-weight: bold;
+}
+.icons { position: relative; }
+
+.product-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 30px 60px;
+}
+
+.sidebar {
+  width: 220px;
+  background: #fce4ec;
+  padding: 20px;
+  border-radius: 12px;
+}
+.sidebar h3 {
+  margin-bottom: 15px;
+  color: #b10053;
+  font-size: 18px;
+}
+.category { list-style: none; padding: 0; }
+.cat-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  background: white;
+  color: #333;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #eee;
+}
+.cat-toggle:hover { background: rgb(251, 180, 209); }
+.cat-toggle::after { content: "\25BE"; font-size: 14px; }
+.sub-cat { list-style: none; padding-left: 20px; margin: 5px 0 10px 0; display: none; }
+.sub-cat li { margin: 6px 0; }
+.sub-cat li a { color: #333; text-decoration: none; font-size: 14px; }
+.sub-cat li a:hover { text-decoration: underline; }
+
+.products-section { flex: 1; }
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.products-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-item {
+  width: 300px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+.product-item:hover { transform: translateY(-5px); }
+.product-item img {
+  width: 100%; height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+.product-item h3 { font-size: 18px; font-weight: 600; margin-bottom: 6px; color: #333; }
+.price { font-size: 18px; font-weight: bold; color: #d16b86; }
+
+.btn-product {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #d16b86;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn-product:hover { background-color: #ba4f70; }
+
+.sort-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+  padding-right: 60px;
+}
+
+.sort-box select {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #d16b86;
+  background: #fff;
+  color: #999;
+  font-size: 13px;
+  width: 130px;
+  cursor: pointer;
+}
+
+/* khi chọn */
+.sort-box select.active {
+  color: #d16b86;
+}
+/* --------------- checkout.php --------------- */
+.checkout-container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: #fff0f5;
+    padding: 20px;
+    border-radius: 12px;
+}
+.checkout-container h2 {
+    text-align: center;
+    color: #b10053;
+}
+.checkout-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+label {
+    font-weight: bold;
+}
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.btn-checkout {
+    background: #d16b86;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 150px;
+    align-self: flex-end;
+}
+.btn-checkout:hover {
+    background: #ba4f70;
+}
+.message {
+    text-align: center;
+    color: green;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.error {
+    text-align: center;
+    color: red;
+    margin-top: 10px;
+}
+
+/* --------------- quanlydonhang.php --------------- */
+.order-box {
+      background: #ffffff;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 8px;
+      max-width: 800px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .order-title {
+      color: #b10053;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .order-detail {
+      margin: 10px 0 20px;
+    }
+    .order-product {
+      margin-left: 20px;
+      padding: 6px 0;
+      border-bottom: 1px dashed #ccc;
+    }
+
+/* --------------- policy.php --------------- */
+.policy-container {
+  max-width: 900px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Tiêu đề */
+.policy-container h1 {
+  text-align: center;
+  font-size: 34px;
+  color: #d16b86;
+  margin-bottom: 30px;
+}
+
+/* Mục */
+.policy-container h2 {
+  font-size: 22px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #333;
+  border-left: 4px solid #d16b86;
+  padding-left: 10px;
+}
+
+/* Nội dung */
+.policy-container p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* List */
+.policy-container ul {
+  margin-left: 20px;
+}
+
+.policy-container li {
+  margin-bottom: 8px;
+}
+
+.product-link {
+    text-decoration: none;
+    color: inherit;
+}
+
